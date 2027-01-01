@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ka"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ტკბილი დღე, საკონდიტრო</title>
+<meta name="description" content="საკონდიტროს საიტის ნიმუში: ტორტები ფასებით და შეკვეთა ერთ გვერდზე.">
+<meta name="claude:search" content="Sample website for a small Georgian cake shop, in Georgian. A visitor picks cakes, chooses a day and gets a ready order message to send to the shop. Drawn as a pastry shop window. Also known as a bakery landing page.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;600;700;800&family=Noto+Serif+Georgian:wght@400;700&display=swap">
+<style>
+:root{--ink:#3a1a10;--frame:#1f6f69;--wall:#c4ebe6;--pale:#fff9f3;--soft:#fbe3d6;--acc:#d6233b;--acc2:#a81429;--s1:#d6233b;--s2:#fff8ec;--s1b:#ffd76b}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{color-scheme:light;margin:0;background:var(--pale);color:var(--ink);font:16px/1.6 'Noto Sans Georgian','DejaVu Sans',sans-serif;overflow-x:clip}
+h1,h2{font-family:'Noto Sans Georgian','DejaVu Sans',sans-serif;font-weight:800;line-height:1.16;margin:0;text-wrap:balance}h2{font-size:clamp(28px,4vw,42px)}h3,p{margin:0}
+.w{max-width:1180px;margin:auto;padding-inline:20px}a{color:inherit}
+button,.btn{font:600 16px/1.2 'Noto Sans Georgian','DejaVu Sans',sans-serif;min-height:48px;padding:12px 24px;border:0;border-radius:99px;background:var(--acc);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+button:hover,.btn:hover{background:var(--acc2)}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.note{background:var(--ink);color:#fff;font-size:14px;text-align:center;padding:8px 16px}
+.top{background:var(--frame);color:#fff}.top .w{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:72px}
+.top b{font-family:'Noto Sans Georgian','DejaVu Sans',sans-serif;font-weight:800;font-size:26px}.top a{font-weight:600;text-underline-offset:5px;padding:12px 0}
+.hero{background:var(--wall);position:relative;text-align:center;overflow:hidden}
+.awn{height:78px;filter:drop-shadow(0 7px 0 rgb(0 0 0/.1))}
+.awn i{display:block;height:100%;background:linear-gradient(90deg,var(--s1) 50%,var(--s2) 50%) calc(50% + 30px) 0/120px 100%;-webkit-mask:linear-gradient(#000 0 0) 50% 0/100% calc(100% - 29px) no-repeat,radial-gradient(circle at 50% 0,#000 29.5px,#0000 30px) 50% 100%/60px 30px repeat-x;mask:linear-gradient(#000 0 0) 50% 0/100% calc(100% - 29px) no-repeat,radial-gradient(circle at 50% 0,#000 29.5px,#0000 30px) 50% 100%/60px 30px repeat-x}
+.hero h1{font-size:clamp(33px,5.4vw,62px);max-width:15em;margin:40px auto 0;padding-inline:20px}
+.hero p{text-wrap:balance;font-size:18px;max-width:34em;margin:16px auto 24px;padding-inline:20px}
+#big{display:block;width:100%;height:clamp(300px,32vw,470px);margin-top:14px}
+#list{padding-block:76px 84px}#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 22px;margin-top:36px}
+#grid article{display:flex;flex-direction:column}.pic{position:relative}.pic svg{width:100%;aspect-ratio:1/1.08;display:block;border-radius:14px}
+.tag{position:absolute;top:14px;right:-6px;background:#fff;color:var(--ink);font-weight:800;font-size:19px;line-height:1;padding:12px 14px 12px 30px;clip-path:polygon(14px 0,100% 0,100% 100%,14px 100%,0 50%);transform:rotate(4deg)}
+.tag::before{content:"";position:absolute;left:13px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:9px;background:var(--acc)}
+#grid h3{font-size:18px;line-height:1.35;margin-top:16px}#grid p{font-size:15px;line-height:1.5;flex:1;margin-top:3px}
+.step{display:inline-flex;align-items:center;align-self:start;margin-top:14px;border-radius:99px;background:var(--soft)}
+.step button{width:46px;min-height:46px;padding:0;font-size:22px;background:none;color:var(--ink)}.step button:hover{background:#fff}.step button+output+button{background:var(--acc);color:#fff}.step button+output+button:hover{background:var(--acc2)}.step output{min-width:34px;text-align:center;font-weight:700}
+#order{background:var(--frame);color:#fff;padding-block:76px 84px}#order .w{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:start}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}label{font-weight:600;font-size:15px}.full{grid-column:1/-1}
+input,textarea{width:100%;font-family:inherit;font-size:16px;line-height:1.4;min-height:50px;padding:12px 14px;margin-top:6px;border:0;border-radius:10px;background:#fff;color:var(--ink)}
+form button{background:var(--s1b);color:var(--ink)}form button:hover{background:#fff}#order :focus-visible{outline-color:#fff}
+#err{font-weight:700;min-height:1.6em}
+.sum{background:#fff;color:var(--ink);padding:32px 28px 44px;border-radius:6px 6px 0 0;-webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/20px 100%;mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/20px 100%}
+.sum h3{font-family:'Noto Sans Georgian','DejaVu Sans',sans-serif;font-weight:800;font-size:23px;text-align:center}.sum ul{list-style:none;margin:20px 0 0;padding:0}.sum li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:2px dotted var(--soft)}.sum li span+span{white-space:nowrap;font-weight:600}
+.sum .t{font-size:27px;font-weight:800;display:flex;justify-content:space-between;padding-top:18px}
+#msg{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--pale);border-radius:10px;padding:16px;margin:18px 0 14px;font-size:15px}#order .sum :focus-visible{outline-color:var(--ink);outline-offset:-4px}.sum small{display:block;font-size:14px;margin-top:12px}
+.info{padding-block:60px}.info .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}.info h3{font-size:19px;margin-bottom:4px}
+footer a{display:inline-block;padding:10px 6px}footer{background:var(--ink);color:#fff;padding:24px 0;font-size:14px}
+#bar{display:none}
+@media(max-width:900px){#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 16px}#order .w{grid-template-columns:minmax(0,1fr);gap:40px}
+#bar:not([hidden]){display:flex;position:fixed;z-index:5;inset:auto 14px 14px;box-shadow:0 8px 24px rgb(0 0 0/.3)}}
+@media(max-width:700px){.info .w{grid-template-columns:minmax(0,1fr)}.hero h1{margin-top:28px}.hero p{font-size:16px}#list,#order{padding-block:56px 64px}}
+@media(max-width:460px){form{grid-template-columns:minmax(0,1fr)}.tag{font-size:17px;padding:10px 11px 10px 26px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<p class="note">ეს საცდელი ნიმუშია. მაღაზია, ფასები და მისამართი გამოგონილია.</p>
+<header class="top"><div class="w"><b>ტკბილი დღე</b><a href="#order">შეკვეთა</a></div></header>
+<section class="hero"><div class="awn"><i></i></div><h1>ტორტი თქვენი ზეიმისთვის</h1><p>აირჩიეთ ტორტი, მიუთითეთ დღე და შეკვეთა მზადაა. შეკვეთა მიიღება 2 დღით ადრე.</p><a class="btn" href="#list">ტორტების ნახვა</a>
+<svg id="big" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="საკონდიტროს ვიტრინა: ტორტები სადგამებზე, კექსები და შუაში სამსართულიანი ტორტი სანთლებით"></svg></section>
+<section id="list" class="w"><h2>ჩვენი ტორტები</h2><div id="grid"></div></section>
+<section id="order"><div class="w"><div><h2>შეკვეთა</h2><form id="form" novalidate>
+<label>სახელი<input id="name" autocomplete="name"></label><label>ტელეფონი<input id="phone" type="tel" autocomplete="tel"></label>
+<label class="full">მისამართი<input id="addr" autocomplete="street-address"></label>
+<label>მიტანის დღე<input id="day" type="date"></label><label>სასურველი დრო<input id="time" type="time" min="10:00" max="20:00"></label>
+<label class="full">წარწერა ტორტზე ან სურვილი<textarea id="card" rows="2" maxlength="200"></textarea></label>
+<button class="full">შეკვეთის მომზადება</button><p id="err" class="full" role="alert"></p></form></div>
+<div class="sum" id="sum" aria-live="polite"><h3>თქვენი შეკვეთა</h3><ul id="lines"></ul><p class="t"><span>სულ</span><span id="total"></span></p>
+<div id="done" hidden><p id="msg"></p><button id="copy" type="button">ტექსტის კოპირება</button><small>ნამდვილ საიტზე ეს ღილაკი პირდაპირ მაღაზიის WhatsApp-ს ან Messenger-ს გახსნის.</small></div></div>
+</div></section>
+<section class="info"><div class="w"><div><h3>სამუშაო საათები</h3><p>ყოველდღე 10:00-20:00</p></div><div><h3>მისამართი</h3><p>სატესტო ქუჩა 1</p></div><div><h3>მიტანა</h3><p>ქალაქში 7 ლარი. სხვა ქალაქში ფასს შეკვეთამდე გეტყვით.</p></div></div></section>
+<footer><div class="w">ტკბილი დღე, საცდელი ნიმუში. საიტი: <a href="../vitrina/">ვიტრინა</a><br>სხვა ნიმუშები: <a href="../flowers/">ყვავილები</a> <a href="../salon/">სალონი</a></div></footer>
+<aside id="vbar" aria-label="ვიტრინა" style="background:#1c2f7c;color:#f3f6ff;text-align:center;padding:34px 20px 38px;font-size:18px;line-height:1.5"><p style="margin:0 auto 16px;max-width:24em;font-size:21px;font-weight:600;color:#f3f6ff">გნებავთ ასეთი საიტი თქვენი საკონდიტროსთვის?</p><a href="../order/?k=shop" style="display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:10px 32px;background:#f3f6ff;color:#1c2f7c;font-weight:700;text-decoration:none;border-radius:4px">შეკვეთა ვიტრინასთან</a><br><a href="../vitrina/" style="display:inline-block;padding:12px;margin-top:8px;color:#f3f6ff;text-decoration:underline;text-underline-offset:4px;font-size:16px">ყველა ნიმუში და ფასი</a></aside>
+<a class="btn" id="bar" href="#order" hidden></a>
+<script>{
+const $=i=>document.getElementById(i),C={"fee": 7, "max": 20, "lead": 2, "hi": "გამარჯობა! მინდა შევუკვეთო:", "card": "წარწერა/სურვილი", "none": "ჯერ აირჩიეთ ტორტი.", "dayErr": "აირჩიეთ დღე, მინიმუმ 2 დღით ადრე."};
+let U=0;
+const drip=(x,t,W,h,c)=>{let p=`M${x-W/2} ${t}`;const n=8,s=W/n;for(let a=0;a<n;a++){const l=h*[.5,.3,.62,.36,.52,.28,.58,.4][a];p+=`v${l-s/2}a${s/2} ${s/2} 0 0 0 ${s} 0V${t}`}return`<path d="${p}Z" fill="${c}"/>`};
+const cake=(x,y,w,tiers)=>{let o='',b=y;tiers.forEach(([k,h,c,c2,ic])=>{const W=w*k,t=b-h,ry=W*.08,id='g'+U++;o+=`<linearGradient id="${id}"><stop stop-color="${c}"/><stop offset=".55" stop-color="${c}"/><stop offset="1" stop-color="${c2}"/></linearGradient><path d="M${x-W/2} ${t}V${b}A${W/2} ${ry} 0 0 0 ${x+W/2} ${b}V${t}Z" fill="url(#${id})"/>`+drip(x,t,W,h*.8,ic)+`<ellipse cx="${x}" cy="${t}" rx="${W/2}" ry="${ry}" fill="${ic}"/><ellipse cx="${x-W*.05}" cy="${t-ry*.12}" rx="${W*.4}" ry="${ry*.66}" fill="#fff" opacity=".28"/>`;for(let i=0;i<=12;i++){const a=Math.PI*i/12;o+=`<circle cx="${x-Math.cos(a)*W*.49}" cy="${b+Math.sin(a)*ry-2}" r="${W*.034}" fill="#fff" stroke="${c2}" stroke-width="1"/>`}b=t});return[o,b]};
+const stand=(x,y,w,h,c,e)=>`<path d="M${x-w*.05} ${y-h}h${w*.1}l${w*.12} ${h}h${-w*.34}Z" fill="${e}"/><ellipse cx="${x}" cy="${y-h+7}" rx="${w*.6}" ry="${w*.085}" fill="${e}"/><ellipse cx="${x}" cy="${y-h}" rx="${w*.6}" ry="${w*.085}" fill="${c}"/>`;
+const cherry=(x,y,r)=>`<path d="M${x} ${y-r}q${r*.2} ${-r*1.6} ${r*1.3} ${-r*2}" fill="none" stroke="#3f7d3a" stroke-width="${r*.2}" stroke-linecap="round"/><circle cx="${x}" cy="${y}" r="${r}" fill="#c4162f"/><circle cx="${x-r*.15}" cy="${y-r*.15}" r="${r*.72}" fill="#e02c46"/><circle cx="${x-r*.38}" cy="${y-r*.4}" r="${r*.2}" fill="#fff" opacity=".85"/>`;
+const berry=(x,y,r)=>`<path d="M${x-r} ${y-r*.5}Q${x-r} ${y+r*.6} ${x} ${y+r*1.2}Q${x+r} ${y+r*.6} ${x+r} ${y-r*.5}Q${x} ${y-r*1.1} ${x-r} ${y-r*.5}Z" fill="#e5304a"/><path d="M${x-r*.8} ${y-r*.8}L${x} ${y-r*.35}L${x+r*.8} ${y-r*.8}L${x} ${y-r*1.2}Z" fill="#4b9145"/>${[[-.45,0],[.4,.05],[0,.5],[0,-.08]].map(([a,b])=>`<circle cx="${x+a*r}" cy="${y+b*r}" r="${r*.09}" fill="#ffe1a8"/>`).join('')}`;
+const kiwi=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#7a5a34"/><circle cx="${x}" cy="${y}" r="${r*.88}" fill="#8fc74a"/><circle cx="${x}" cy="${y}" r="${r*.35}" fill="#f0f5cf"/>${[...Array(8)].map((_,i)=>`<circle cx="${x+Math.cos(i*.785)*r*.55}" cy="${y+Math.sin(i*.785)*r*.55}" r="${r*.07}" fill="#2b2b16"/>`).join('')}`;
+const orange=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#f28a1c"/><circle cx="${x}" cy="${y}" r="${r*.82}" fill="#ffbf66"/>${[0,60,120].map(a=>`<path d="M${x-r*.75} ${y}h${r*1.5}" stroke="#f9a03a" stroke-width="${r*.12}" transform="rotate(${a} ${x} ${y})"/>`).join('')}`;
+const candle=(x,y,h,c)=>`<rect x="${x-3.5}" y="${y-h}" width="7" height="${h}" rx="2" fill="${c}"/><path d="M${x-3.5} ${y-h*.35}l7-5M${x-3.5} ${y-h*.7}l7-5" stroke="#fff" stroke-width="2.4"/><path d="M${x} ${y-h-19}q10 11 0 17q-10-6 0-17Z" fill="#ffb52e"/><path d="M${x} ${y-h-11}q5 5 0 9q-5-4 0-9Z" fill="#fff3c4"/>`;
+const puff=(x,y,r,c="#fff8ec")=>`<path d="M${x-r} ${y}Q${x-r*.9} ${y-r*.8} ${x-r*.3} ${y-r*.8}Q${x} ${y-r*1.9} ${x+r*.3} ${y-r*.8}Q${x+r*.9} ${y-r*.8} ${x+r} ${y}Z" fill="${c}"/>`;
+const cup=(x,y,s,c,w)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-27-34H27L20 0H-20Z" fill="${w}"/><path d="M-15-34l4 34M-4-34l1 34M8-34l-2 34M19-34l-5 34" stroke="#fff" stroke-width="2.5" opacity=".6"/><ellipse cy="-38" rx="33" ry="13" fill="${c}"/><ellipse cy="-52" rx="25" ry="12" fill="${c}"/><ellipse cy="-64" rx="15" ry="9" fill="${c}"/><path d="M-27-42q26 13 54-2M-19-56q19 9 38-2" fill="none" stroke="#fff" stroke-width="3" opacity=".6" stroke-linecap="round"/>${cherry(0,-78,8)}</g>`;
+const V=['#fff8ec','#f0dcc4'],K=['#7b3f28','#532515'],G=['#f6c987','#dda257'],M=['#a5e0d9','#74bfb7'],PK='#f78fab',CH='#8f4a2e';
+const row=(f,x,y,w,n,r)=>[...Array(n)].map((_,i)=>f(x-w/2+w*i/(n-1),y,r)).join('');
+{let h='<rect y="370" width="1200" height="30" fill="#8a4a2f"/><rect y="370" width="1200" height="7" fill="#b0663f"/>';
+const put=(x,w,s,T,top)=>{const y=372-s;h+=stand(x,372,w,s,'#fff','#f3d9dd');const[c,t]=cake(x,y-4,w,T);h+=c+top(t)};
+h+=cup(35,372,1,'#ffd76b','#d6233b');
+put(170,160,96,[[1,86,...K,CH]],t=>row(puff,170,t+2,112,5,13)+row(cherry,170,t-14,112,5,9));
+h+=cup(298,372,1.05,PK,'#7b3f28');
+put(402,140,44,[[1,72,...G,'#fff8ec']],t=>kiwi(360,t-9,13)+orange(388,t-10,13)+berry(416,t-10,12)+kiwi(443,t-9,12));
+put(600,250,30,[[1,96,...V,PK],[.7,78,...K,'#fff8ec'],[.42,58,...V,PK]],t=>candle(580,t+3,38,'#d6233b')+candle(600,t+6,44,'#f0a51e')+candle(620,t+3,38,'#d6233b')+[498,523,677,702].map((x,i)=>berry(x,i%3?247:241,12)).join('')+cherry(541,161,9)+cherry(659,161,9));
+put(798,140,44,[[1,72,...M,'#fff8ec']],t=>row(berry,798,t-9,92,4,12));
+h+=cup(902,372,1.05,'#fff8ec','#d6233b');
+put(1030,160,96,[[1,86,...V,PK]],t=>row((x,y,r)=>puff(x,y,r,'#fff'),1030,t+2,112,5,13)+row(berry,1030,t-16,112,5,9));
+h+=cup(1165,372,1,PK,'#4ba79e');$('big').innerHTML=h}
+const mini=(bg,T,top)=>{const[c,t]=cake(130,214,168,T);return`<rect width="260" height="280" fill="${bg}"/><ellipse cx="130" cy="262" rx="50" ry="7" fill="#000" opacity=".1"/>${stand(130,262,168,42,'#fff','#ecd9d2')}${c}${top(t)}`};
+const items=[
+{n:'შოკოლადის ტორტი',d:'10-12 ნაჭერი, ალუბლით',p:70,s:mini('#ffd76b',[[1,92,...K,CH]],t=>row((x,y,r)=>puff(x,y,r,'#fff8ec'),130,t+3,116,5,14)+row(cherry,130,t-15,116,5,10))},
+{n:'მარწყვის ტორტი',d:'10-12 ნაჭერი, ნაღების კრემით',p:75,s:mini('#9fdcd5',[[1,92,...V,PK]],t=>row(berry,130,t-9,116,5,13))},
+{n:'საბავშვო ტორტი',d:'2 სართული, სანთლებით და წარწერით',p:120,s:mini('#f78fab',[[1,68,...V,'#ffd76b'],[.62,56,...M,'#fff8ec']],t=>candle(110,t+3,30,'#d6233b')+candle(130,t+5,36,'#f0a51e')+candle(150,t+3,30,'#d6233b')+berry(64,141,10)+berry(196,141,10))},
+{n:'ხილის ტორტი',d:'8-10 ნაჭერი, სეზონური ხილით',p:65,s:mini('#ffc2a1',[[1,74,...G,'#fff8ec']],t=>berry(74,t-9,12)+kiwi(102,t-10,14)+orange(131,t-11,14)+cherry(158,t-9,11)+kiwi(186,t-9,13))}];
+
+const q=items.map(()=>0);let ready=false;
+$('grid').innerHTML=items.map((t,i)=>`<article><div class="pic"><svg viewBox="0 0 260 280" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${t.n}">${t.s}</svg><span class="tag">${t.p} ₾</span></div><h3>${t.n}</h3><p>${t.d}</p><div class="step"><button type="button" data-i="${i}" data-s="-1" aria-label="${t.n}, ერთით ნაკლები">−</button><output id="q${i}">0</output><button type="button" data-i="${i}" data-s="1" aria-label="${t.n}, ერთით მეტი">+</button></div></article>`).join('');
+const sum=()=>q.reduce((s,n,i)=>s+n*items[i].p,0),full=()=>sum()?sum()+C.fee:0;
+const show=()=>{q.forEach((n,i)=>$('q'+i).textContent=n);$('lines').innerHTML=sum()?items.map((t,i)=>q[i]?`<li><span>${t.n}${C.max>1?' × '+q[i]:''}</span><span>${t.p*q[i]} ₾</span></li>`:'').join('')+(C.fee?`<li><span>მიტანა ქალაქში</span><span>${C.fee} ₾</span></li>`:''):'<li>ჯერ არაფერი აგირჩევიათ.</li>';$('total').textContent=full()+' ₾';$('bar').hidden=!sum()||seen;$('bar').textContent=`შეკვეთა, ${full()} ₾`;if(!ready)$('done').hidden=true};
+let seen=false;new IntersectionObserver(e=>{seen=e[0].isIntersecting||e[0].boundingClientRect.top<0;show()}).observe($('order'));
+const v=i=>$(i)?.value.trim()||'';
+const text=()=>[C.hi,...items.map((t,i)=>q[i]?`• ${t.n}${C.max>1?' × '+q[i]:''}`:'').filter(Boolean),`${C.fee?'სულ მიტანით':'სულ'}: ${full()} ₾`,`სახელი: ${v('name')}`,`ტელეფონი: ${v('phone')}`,v('addr')&&`მისამართი: ${v('addr')}`,v('day')&&`დღე: ${v('day').split('-').reverse().join('.')} ${v('time')}`.trim(),v('card')&&`${C.card}: ${v('card')}`].filter(Boolean).join('\n');
+$('grid').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;q[i]=Math.min(C.max,Math.max(0,q[i]+ +b.dataset.s));ready=false;show()};
+$('form').oninput=()=>{ready=false;show()};
+$('form').onsubmit=e=>{e.preventDefault();const bad=!sum()?[C.none,'']:!v('name')?['მიუთითეთ სახელი.','name']:v('phone').replace(/\D/g,'').length<9?['შეამოწმეთ ტელეფონის ნომერი.','phone']:$('addr')&&!v('addr')?['მიუთითეთ მისამართი.','addr']:C.dayErr&&(!v('day')||v('day')<$('day').min)?[C.dayErr,'day']:null;$('err').textContent=bad?bad[0]:'';if(bad){bad[1]?$(bad[1]).focus():$('list').scrollIntoView();return}ready=true;show();$('msg').textContent=text();$('done').hidden=false;$('copy').textContent='ტექსტის კოპირება';$('sum').scrollIntoView({block:'nearest'})};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('msg').textContent);$('copy').textContent='დაკოპირდა'}catch{$('copy').textContent='მონიშნეთ ტექსტი და დააკოპირეთ'}};
+const now=new Date(Date.now()+C.lead*864e5);$('day').min=new Date(now-now.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+show();
+}</script></body></html>

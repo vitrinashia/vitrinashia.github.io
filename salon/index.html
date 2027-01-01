@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ka"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>სარკე, სილამაზის სალონი</title>
+<meta name="description" content="სილამაზის სალონის საიტის ნიმუში: ფასები და ჩაწერა ერთ გვერდზე.">
+<meta name="claude:search" content="Sample website for a small Georgian beauty salon, in Georgian. A visitor picks services, sees the total price and gets a ready booking message to send to the salon. Drawn as a vanity shelf with a lit mirror. Also known as a salon landing page or price list.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;600;700;800&family=Noto+Serif+Georgian:wght@400;700&display=swap">
+<style>
+:root{--ink:#33143f;--frame:#4e2464;--wall:#ffd3c7;--pale:#fff7f5;--soft:#f6dff0;--acc:#c91a50;--acc2:#9c0f3b;--s1:#8e5bd0;--s2:#fff6fb;--s1b:#ffb8a6}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{color-scheme:light;margin:0;background:var(--pale);color:var(--ink);font:16px/1.6 'Noto Sans Georgian','DejaVu Sans',sans-serif;overflow-x:clip}
+h1,h2{font-family:'Noto Serif Georgian','DejaVu Serif',serif;font-weight:400;line-height:1.16;margin:0;text-wrap:balance}h2{font-size:clamp(28px,4vw,42px)}h3,p{margin:0}
+.w{max-width:1180px;margin:auto;padding-inline:20px}a{color:inherit}
+button,.btn{font:600 16px/1.2 'Noto Sans Georgian','DejaVu Sans',sans-serif;min-height:48px;padding:12px 24px;border:0;border-radius:99px;background:var(--acc);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+button:hover,.btn:hover{background:var(--acc2)}:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.note{background:var(--ink);color:#fff;font-size:14px;text-align:center;padding:8px 16px}
+.top{background:var(--frame);color:#fff}.top .w{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:72px}
+.top b{font-family:'Noto Serif Georgian','DejaVu Serif',serif;font-weight:400;font-size:26px}.top a{font-weight:600;text-underline-offset:5px;padding:12px 0}
+.hero{background:var(--wall);position:relative;text-align:center;overflow:hidden}
+.awn{height:78px;filter:drop-shadow(0 7px 0 rgb(0 0 0/.1))}
+.awn i{display:block;height:100%;background:linear-gradient(90deg,var(--s1) 50%,var(--s2) 50%) calc(50% + 30px) 0/120px 100%;-webkit-mask:linear-gradient(#000 0 0) 50% 0/100% calc(100% - 29px) no-repeat,radial-gradient(circle at 50% 0,#000 29.5px,#0000 30px) 50% 100%/60px 30px repeat-x;mask:linear-gradient(#000 0 0) 50% 0/100% calc(100% - 29px) no-repeat,radial-gradient(circle at 50% 0,#000 29.5px,#0000 30px) 50% 100%/60px 30px repeat-x}
+.hero h1{font-size:clamp(33px,5.4vw,62px);max-width:15em;margin:40px auto 0;padding-inline:20px}
+.hero p{text-wrap:balance;font-size:18px;max-width:34em;margin:16px auto 24px;padding-inline:20px}
+#big{display:block;width:100%;height:clamp(300px,32vw,470px);margin-top:14px}
+#list{padding-block:76px 84px}#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 22px;margin-top:36px}
+#grid article{display:flex;flex-direction:column}.pic{position:relative}.pic svg{width:100%;aspect-ratio:1/1.08;display:block;border-radius:14px}
+.tag{position:absolute;top:14px;right:-6px;background:#fff;color:var(--ink);font-weight:800;font-size:19px;line-height:1;padding:12px 14px 12px 30px;clip-path:polygon(14px 0,100% 0,100% 100%,14px 100%,0 50%);transform:rotate(4deg)}
+.tag::before{content:"";position:absolute;left:13px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:9px;background:var(--acc)}
+#grid h3{font-size:18px;line-height:1.35;margin-top:16px}#grid p{font-size:15px;line-height:1.5;flex:1;margin-top:3px}
+.step{display:inline-flex;align-items:center;align-self:start;margin-top:14px;border-radius:99px;background:var(--soft)}
+.step button{width:46px;min-height:46px;padding:0;font-size:22px;background:none;color:var(--ink)}.step button:hover{background:#fff}.step button+output+button{background:var(--acc);color:#fff}.step button+output+button:hover{background:var(--acc2)}.step output{min-width:34px;text-align:center;font-weight:700}
+#order{background:var(--frame);color:#fff;padding-block:76px 84px}#order .w{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:start}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}label{font-weight:600;font-size:15px}.full{grid-column:1/-1}
+input,textarea{width:100%;font-family:inherit;font-size:16px;line-height:1.4;min-height:50px;padding:12px 14px;margin-top:6px;border:0;border-radius:10px;background:#fff;color:var(--ink)}
+form button{background:var(--s1b);color:var(--ink)}form button:hover{background:#fff}#order :focus-visible{outline-color:#fff}
+#err{font-weight:700;min-height:1.6em}
+.sum{background:#fff;color:var(--ink);padding:32px 28px 44px;border-radius:6px 6px 0 0;-webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/20px 100%;mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/20px 100%}
+.sum h3{font-family:'Noto Serif Georgian','DejaVu Serif',serif;font-weight:400;font-size:23px;text-align:center}.sum ul{list-style:none;margin:20px 0 0;padding:0}.sum li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:2px dotted var(--soft)}.sum li span+span{white-space:nowrap;font-weight:600}
+.sum .t{font-size:27px;font-weight:800;display:flex;justify-content:space-between;padding-top:18px}
+#msg{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--pale);border-radius:10px;padding:16px;margin:18px 0 14px;font-size:15px}#order .sum :focus-visible{outline-color:var(--ink);outline-offset:-4px}.sum small{display:block;font-size:14px;margin-top:12px}
+.info{padding-block:60px}.info .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}.info h3{font-size:19px;margin-bottom:4px}
+footer a{display:inline-block;padding:10px 6px}footer{background:var(--ink);color:#fff;padding:24px 0;font-size:14px}
+#bar{display:none}
+@media(max-width:900px){#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 16px}#order .w{grid-template-columns:minmax(0,1fr);gap:40px}
+#bar:not([hidden]){display:flex;position:fixed;z-index:5;inset:auto 14px 14px;box-shadow:0 8px 24px rgb(0 0 0/.3)}}
+@media(max-width:700px){.info .w{grid-template-columns:minmax(0,1fr)}.hero h1{margin-top:28px}.hero p{font-size:16px}#list,#order{padding-block:56px 64px}}
+@media(max-width:460px){form{grid-template-columns:minmax(0,1fr)}.tag{font-size:17px;padding:10px 11px 10px 26px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<p class="note">ეს საცდელი ნიმუშია. სალონი, ფასები და მისამართი გამოგონილია.</p>
+<header class="top"><div class="w"><b>სარკე</b><a href="#order">ჩაწერა</a></div></header>
+<section class="hero"><div class="awn"><i></i></div><h1>ჩაეწერეთ სალონში ერთ წუთში</h1><p>აირჩიეთ მომსახურება, ნახეთ ფასი და მოგვწერეთ სასურველი დრო.</p><a class="btn" href="#list">ფასების ნახვა</a>
+<svg id="big" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="სალონის თარო: განათებული სარკე, ლაქები, ფუნჯები და ფენი"></svg></section>
+<section id="list" class="w"><h2>მომსახურება და ფასები</h2><div id="grid"></div></section>
+<section id="order"><div class="w"><div><h2>ჩაწერა</h2><form id="form" novalidate>
+<label>სახელი<input id="name" autocomplete="name"></label><label>ტელეფონი<input id="phone" type="tel" autocomplete="tel"></label>
+
+<label>სასურველი დღე<input id="day" type="date"></label><label>სასურველი დრო<input id="time" type="time" min="10:00" max="20:00"></label>
+<label class="full">კომენტარი, თუ გსურთ<textarea id="card" rows="2" maxlength="200"></textarea></label>
+<button class="full">ჩაწერის მომზადება</button><p id="err" class="full" role="alert"></p></form></div>
+<div class="sum" id="sum" aria-live="polite"><h3>თქვენი ჩანაწერი</h3><ul id="lines"></ul><p class="t"><span>სულ</span><span id="total"></span></p>
+<div id="done" hidden><p id="msg"></p><button id="copy" type="button">ტექსტის კოპირება</button><small>ნამდვილ საიტზე ეს ღილაკი პირდაპირ სალონის WhatsApp-ს ან Messenger-ს გახსნის.</small></div></div>
+</div></section>
+<section class="info"><div class="w"><div><h3>სამუშაო საათები</h3><p>ყოველდღე 10:00-20:00</p></div><div><h3>მისამართი</h3><p>სატესტო ქუჩა 1</p></div><div><h3>ვიზიტის შეცვლა</h3><p>თუ ვერ მოდიხართ, მოგვწერეთ ერთი დღით ადრე.</p></div></div></section>
+<footer><div class="w">სარკე, საცდელი ნიმუში. საიტი: <a href="../vitrina/">ვიტრინა</a><br>სხვა ნიმუშები: <a href="../flowers/">ყვავილები</a> <a href="../cakes/">საკონდიტრო</a></div></footer>
+<aside id="vbar" aria-label="ვიტრინა" style="background:#1c2f7c;color:#f3f6ff;text-align:center;padding:34px 20px 38px;font-size:18px;line-height:1.5"><p style="margin:0 auto 16px;max-width:24em;font-size:21px;font-weight:600;color:#f3f6ff">გნებავთ ასეთი საიტი თქვენი სალონისთვის?</p><a href="../order/?k=shop" style="display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:10px 32px;background:#f3f6ff;color:#1c2f7c;font-weight:700;text-decoration:none;border-radius:4px">შეკვეთა ვიტრინასთან</a><br><a href="../vitrina/" style="display:inline-block;padding:12px;margin-top:8px;color:#f3f6ff;text-decoration:underline;text-underline-offset:4px;font-size:16px">ყველა ნიმუში და ფასი</a></aside>
+<a class="btn" id="bar" href="#order" hidden></a>
+<script>{
+const $=i=>document.getElementById(i),C={"fee": 0, "max": 1, "lead": 0, "hi": "გამარჯობა! მინდა ჩავეწერო:", "card": "კომენტარი", "none": "ჯერ აირჩიეთ მომსახურება.", "dayErr": "აირჩიეთ დღე."};
+const G=(x,y,s,f,a=0)=>`<g transform="translate(${x} ${y}) rotate(${a}) scale(${s})">${f}</g>`;
+const polish=(x,y,s,c)=>G(x,y,s,`<path d="M-11-60L-9-116Q0-122 9-116L11-60Z" fill="#33143f"/><path d="M-6-64L-5-112" stroke="#fff" stroke-width="3" opacity=".35" stroke-linecap="round"/><rect x="-10" y="-61" width="20" height="8" fill="#e9c46a"/><path d="M-28-36Q-28-54-12-54H12Q28-54 28-36V-8Q28 0 20 0H-20Q-28 0-28-8Z" fill="${c}"/><path d="M28-36V-8Q28 0 20 0H6Q18-20 14-54Q28-52 28-36Z" fill="#000" opacity=".12"/><rect x="-21" y="-42" width="7" height="32" rx="3.5" fill="#fff" opacity=".6"/>`);
+const lip=(x,y,s,c)=>G(x,y,s,`<path d="M-12-66V-100Q-10-118 12-124V-66Z" fill="${c}"/><path d="M-12-100Q-10-118 12-124Q8-106-12-100Z" fill="#fff" opacity=".3"/><rect x="-15" y="-70" width="30" height="26" fill="#e9c46a"/><rect x="-9" y="-70" width="6" height="26" fill="#fff" opacity=".5"/><rect x="-19" y="-46" width="38" height="46" rx="3" fill="#33143f"/><rect x="-13" y="-42" width="5" height="38" rx="2" fill="#fff" opacity=".25"/>`);
+const comb=(x,y,s,a)=>G(x,y,s,`${[...Array(15)].map((_,i)=>`<rect x="${-72+i*10}" y="-4" width="5" height="40" rx="2.5" fill="#d9a93a"/>`).join('')}<rect x="-80" y="-20" width="160" height="22" rx="11" fill="#f2c75c"/><rect x="-68" y="-15" width="110" height="4" rx="2" fill="#fff" opacity=".6"/>`,a);
+const scis=(x,y,s,a)=>G(x,y,s,`<path d="M-5 0L-18-104Q-7-100 6 4Z" fill="#fff"/><path d="M5 0L18-104Q7-100-6 4Z" fill="#cfc4dc"/><g fill="none" stroke="#33143f" stroke-width="8"><path d="M-6 2L11 22M6 2L-11 22" stroke-linecap="round"/><ellipse cx="-18" cy="36" rx="14" ry="18" transform="rotate(20 -18 36)"/><ellipse cx="18" cy="36" rx="14" ry="18" transform="rotate(-20 18 36)"/></g><circle r="5" fill="#e9c46a"/>`,a);
+const dry=(x,y,s,c,e,a=0)=>G(x,y,s,`<path d="M4 20L18 92Q20 104 8 104H-8Q-18 104-18 94L-22 20Z" fill="${e}"/><path d="M-50-34Q-14-54 26-40L92-28V20L26 32Q-14 46-50 26Q-66-4-50-34Z" fill="${c}"/><rect x="88" y="-34" width="18" height="60" rx="4" fill="#33143f"/><circle cx="-18" cy="-4" r="22" fill="${e}"/><circle cx="-18" cy="-4" r="13" fill="#fff" opacity=".45"/><path d="M14-30Q44-26 72-21" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".55" fill="none"/>`,a);
+const brush=(x,y,s,c,a)=>G(x,y,s,`<path d="M-5 0L-3-70H3L5 0Z" fill="#33143f"/><rect x="-8" y="-86" width="16" height="20" fill="#e9c46a"/><path d="M-8-86Q-24-116 0-142Q24-116 8-86Z" fill="${c}"/><path d="M-4-90Q-10-114 0-130" stroke="#fff" stroke-width="3" fill="none" opacity=".5"/>`,a);
+const pump=(x,y,s,c,l)=>G(x,y,s,`<path d="M-3-128H-26V-120H-3V-104H5V-128Z" fill="#33143f"/><rect x="-13" y="-110" width="26" height="14" rx="2" fill="#e9c46a"/><rect x="-30" y="-98" width="60" height="98" rx="10" fill="${c}"/><rect x="-22" y="-70" width="44" height="42" rx="3" fill="#fff"/><path d="M-13-54H13M-9-44H9" stroke="${l}" stroke-width="4" stroke-linecap="round"/><rect x="-24" y="-90" width="6" height="14" rx="3" fill="#fff" opacity=".6"/>`);
+const plant=(x,y,s)=>G(x,y,s,[-58,-36,-16,8,30,54].map((a,i)=>`<g transform="translate(0 -56) rotate(${a})"><path d="M0 0Q26-50 0-112Q-26-50 0 0Z" fill="${i%2?'#3f8f68':'#2d7452'}"/><path d="M0 0V-98" stroke="#fff" stroke-width="1.6" opacity=".35"/></g>`).join('')+`<path d="M-38-62H38L28 0H-28Z" fill="#fff"/><path d="M-36-46H36L34-34H-34Z" fill="#f2c75c"/>`);
+const towels=(x,y,s)=>G(x,y,s,['#fff','#ffb8a6','#c9a6e8'].map((c,i)=>`<rect x="${-62+i*4}" y="${-30-i*30}" width="${124-i*8}" height="30" rx="14" fill="${c}"/><path d="M${-44+i*4} ${-15-i*30}H${46-i*4}" stroke="#33143f" stroke-width="2" opacity=".14"/>`).join(''));
+const jar=(x,y,s,c)=>G(x,y,s,`<rect x="-34" y="-36" width="68" height="36" rx="8" fill="${c}"/><rect x="-37" y="-54" width="74" height="20" rx="5" fill="#33143f"/><rect x="-26" y="-28" width="7" height="18" rx="3" fill="#fff" opacity=".6"/>`);
+const mir=(x,y,r)=>`<path d="M${x-26} ${y+r-6}H${x+26}L${x+46} 372H${x-46}Z" fill="#e0b045"/><circle cx="${x}" cy="${y}" r="${r}" fill="#f2c75c"/><circle cx="${x}" cy="${y}" r="${r*.8}" fill="#fff6fb"/><clipPath id="m"><circle cx="${x}" cy="${y}" r="${r*.8}"/></clipPath><g clip-path="url(#m)" stroke="#ffdcd6" stroke-linecap="round"><path d="M${x-r*.8} ${y+r*.5}L${x+r*.3} ${y-r}" stroke-width="30"/><path d="M${x-r*.3} ${y+r*.8}L${x+r*.8} ${y-r*.5}" stroke-width="14"/></g>`+[...Array(14)].map((_,i)=>{const a=i/14*6.283+.22;return`<circle cx="${x+Math.cos(a)*r*.9}" cy="${y+Math.sin(a)*r*.9}" r="${r*.066}" fill="#fff"/><circle cx="${x+Math.cos(a)*r*.9}" cy="${y+Math.sin(a)*r*.9}" r="${r*.13}" fill="#fff" opacity=".35"/>`}).join('');
+$('big').innerHTML=`<rect y="370" width="1200" height="30" fill="#6b3f86"/><rect y="370" width="1200" height="7" fill="#8f5fae"/>`+plant(70,372,1.25)+pump(180,372,1.2,'#c9a6e8','#8e5bd0')+pump(258,372,1,'#ff9d85','#e0245e')+towels(366,372,1.05)+jar(366,277,.8,'#e0245e')+lip(462,372,1.1,'#e0245e')+mir(600,172,150)+polish(722,372,1.1,'#ff7a59')+polish(784,372,.95,'#e0245e')+polish(840,372,1.05,'#8e5bd0')+brush(888,372,1.15,'#ffb8a6',-9)+brush(925,372,1.2,'#e0245e',4)+brush(958,372,1.1,'#c9a6e8',14)+`<path d="M884 300H966L958 372H892Z" fill="#fff"/><path d="M886 316H964L963 328H887Z" fill="#e0245e"/>`+dry(1062,266,1,'#ff9d85','#e0245e')+jar(1160,372,.95,'#f2c75c');
+const mini=(bg,f)=>`<rect width="260" height="280" fill="${bg}"/><rect y="232" width="260" height="48" fill="#fff" opacity=".5"/>${f}`;
+const items=[
+{n:'მანიკური',d:'მოვლა და გელ-ლაქი, 90 წუთი',p:45,s:mini('#ffd985',polish(70,238,1.15,'#e0245e')+polish(190,238,1.15,'#8e5bd0')+polish(130,246,1.4,'#ff7a59'))},
+{n:'თმის შეჭრა',d:'დაბანა, შეჭრა, გაშრობა, 60 წუთი',p:40,s:mini('#b48adb',comb(172,140,.95,-72)+scis(100,168,1.25,-8))},
+{n:'დღის მაკიაჟი',d:'კონსულტაციით, 60 წუთი',p:70,s:mini('#ffb8a6',brush(180,242,1.35,'#c9a6e8',12)+lip(80,242,1.3,'#e0245e')+jar(142,248,1,'#f2c75c'))},
+{n:'თმის შეღებვა',d:'ფასი საშუალო სიგრძეზე, 2-3 საათი',p:120,s:mini('#f0678f',pump(68,242,1.2,'#c9a6e8','#8e5bd0')+dry(150,140,.92,'#ffd985','#8e5bd0',-8))}];
+
+const q=items.map(()=>0);let ready=false;
+$('grid').innerHTML=items.map((t,i)=>`<article><div class="pic"><svg viewBox="0 0 260 280" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${t.n}">${t.s}</svg><span class="tag">${t.p} ₾</span></div><h3>${t.n}</h3><p>${t.d}</p><div class="step"><button type="button" data-i="${i}" data-s="-1" aria-label="${t.n}, ერთით ნაკლები">−</button><output id="q${i}">0</output><button type="button" data-i="${i}" data-s="1" aria-label="${t.n}, ერთით მეტი">+</button></div></article>`).join('');
+const sum=()=>q.reduce((s,n,i)=>s+n*items[i].p,0),full=()=>sum()?sum()+C.fee:0;
+const show=()=>{q.forEach((n,i)=>$('q'+i).textContent=n);$('lines').innerHTML=sum()?items.map((t,i)=>q[i]?`<li><span>${t.n}${C.max>1?' × '+q[i]:''}</span><span>${t.p*q[i]} ₾</span></li>`:'').join('')+(C.fee?`<li><span>მიტანა ქალაქში</span><span>${C.fee} ₾</span></li>`:''):'<li>ჯერ არაფერი აგირჩევიათ.</li>';$('total').textContent=full()+' ₾';$('bar').hidden=!sum()||seen;$('bar').textContent=`ჩაწერა, ${full()} ₾`;if(!ready)$('done').hidden=true};
+let seen=false;new IntersectionObserver(e=>{seen=e[0].isIntersecting||e[0].boundingClientRect.top<0;show()}).observe($('order'));
+const v=i=>$(i)?.value.trim()||'';
+const text=()=>[C.hi,...items.map((t,i)=>q[i]?`• ${t.n}${C.max>1?' × '+q[i]:''}`:'').filter(Boolean),`${C.fee?'სულ მიტანით':'სულ'}: ${full()} ₾`,`სახელი: ${v('name')}`,`ტელეფონი: ${v('phone')}`,v('addr')&&`მისამართი: ${v('addr')}`,v('day')&&`დღე: ${v('day').split('-').reverse().join('.')} ${v('time')}`.trim(),v('card')&&`${C.card}: ${v('card')}`].filter(Boolean).join('\n');
+$('grid').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;q[i]=Math.min(C.max,Math.max(0,q[i]+ +b.dataset.s));ready=false;show()};
+$('form').oninput=()=>{ready=false;show()};
+$('form').onsubmit=e=>{e.preventDefault();const bad=!sum()?[C.none,'']:!v('name')?['მიუთითეთ სახელი.','name']:v('phone').replace(/\D/g,'').length<9?['შეამოწმეთ ტელეფონის ნომერი.','phone']:$('addr')&&!v('addr')?['მიუთითეთ მისამართი.','addr']:C.dayErr&&(!v('day')||v('day')<$('day').min)?[C.dayErr,'day']:null;$('err').textContent=bad?bad[0]:'';if(bad){bad[1]?$(bad[1]).focus():$('list').scrollIntoView();return}ready=true;show();$('msg').textContent=text();$('done').hidden=false;$('copy').textContent='ტექსტის კოპირება';$('sum').scrollIntoView({block:'nearest'})};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('msg').textContent);$('copy').textContent='დაკოპირდა'}catch{$('copy').textContent='მონიშნეთ ტექსტი და დააკოპირეთ'}};
+const now=new Date(Date.now()+C.lead*864e5);$('day').min=new Date(now-now.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+show();
+}</script></body></html>
